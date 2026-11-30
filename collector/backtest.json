@@ -1,737 +1,5 @@
 [
   {
-    "date": "20261014",
-    "stocks": [
-      {
-        "ticker": "900120",
-        "name": "씨엑스아이",
-        "score": 61,
-        "close_price": 4595,
-        "change_rate": 29.99
-      },
-      {
-        "ticker": "199730",
-        "name": "바이오인프라",
-        "score": 65,
-        "close_price": 1981,
-        "change_rate": 29.99,
-        "next_change_pct": 29.98
-      },
-      {
-        "ticker": "377220",
-        "name": "프롬바이오",
-        "score": 59,
-        "close_price": 2455,
-        "change_rate": 29.96,
-        "next_change_pct": 6.92
-      },
-      {
-        "ticker": "010580",
-        "name": "에스엠벡셀",
-        "score": 56,
-        "close_price": 2670,
-        "change_rate": 29.93,
-        "next_change_pct": 7.12
-      },
-      {
-        "ticker": "012340",
-        "name": "뉴인텍",
-        "score": 67,
-        "close_price": 600,
-        "change_rate": 29.87,
-        "next_change_pct": 30.0
-      },
-      {
-        "ticker": "065650",
-        "name": "하이퍼코퍼레이션",
-        "score": 71,
-        "close_price": 2515,
-        "change_rate": 29.84,
-        "next_change_pct": 29.82
-      },
-      {
-        "ticker": "015260",
-        "name": "에이엔피",
-        "score": 74,
-        "close_price": 292,
-        "change_rate": 29.78,
-        "next_change_pct": 29.79
-      },
-      {
-        "ticker": "000650",
-        "name": "천일고속",
-        "score": 64,
-        "close_price": 224000,
-        "change_rate": 29.78
-      },
-      {
-        "ticker": "011330",
-        "name": "유니켐",
-        "score": 79,
-        "close_price": 6340,
-        "change_rate": 29.39
-      },
-      {
-        "ticker": "452280",
-        "name": "한선엔지니어링",
-        "score": 62,
-        "close_price": 16080,
-        "change_rate": 28.13
-      },
-      {
-        "ticker": "089590",
-        "name": "제주항공",
-        "score": 54,
-        "close_price": 5490,
-        "change_rate": 23.09
-      },
-      {
-        "ticker": "263700",
-        "name": "케어랩스",
-        "score": 69,
-        "close_price": 2465,
-        "change_rate": 22.33,
-        "next_change_pct": -14.81
-      },
-      {
-        "ticker": "084670",
-        "name": "동양고속",
-        "score": 72,
-        "close_price": 41950,
-        "change_rate": 22.13
-      },
-      {
-        "ticker": "003830",
-        "name": "대한화섬",
-        "score": 57,
-        "close_price": 127900,
-        "change_rate": 20.77
-      },
-      {
-        "ticker": "128820",
-        "name": "대성산업",
-        "score": 56,
-        "close_price": 5040,
-        "change_rate": 20.0
-      },
-      {
-        "ticker": "219750",
-        "name": "한국비티비",
-        "score": 53,
-        "close_price": 2265,
-        "change_rate": 18.46
-      },
-      {
-        "ticker": "009190",
-        "name": "대양금속",
-        "score": 73,
-        "close_price": 786,
-        "change_rate": 18.2,
-        "next_change_pct": 4.07
-      },
-      {
-        "ticker": "039610",
-        "name": "화성밸브",
-        "score": 51,
-        "close_price": 6980,
-        "change_rate": 16.92,
-        "next_change_pct": 3.72
-      },
-      {
-        "ticker": "099390",
-        "name": "브레인즈컴퍼니",
-        "score": 47,
-        "close_price": 3900,
-        "change_rate": 16.24,
-        "next_change_pct": -12.82
-      },
-      {
-        "ticker": "121890",
-        "name": "에스디시스템",
-        "score": 15,
-        "close_price": 2945,
-        "change_rate": 14.81
-      },
-      {
-        "ticker": "389470",
-        "name": "인벤티지랩",
-        "score": 48,
-        "close_price": 26700,
-        "change_rate": 14.35
-      },
-      {
-        "ticker": "001525",
-        "name": "동양우",
-        "score": 49,
-        "close_price": 7190,
-        "change_rate": 14.13,
-        "next_change_pct": 5.01
-      },
-      {
-        "ticker": "398120",
-        "name": "에스지헬스케어",
-        "score": 46,
-        "close_price": 2660,
-        "change_rate": 13.92
-      },
-      {
-        "ticker": "130740",
-        "name": "티피씨글로벌",
-        "score": 53,
-        "close_price": 1942,
-        "change_rate": 13.3
-      },
-      {
-        "ticker": "396300",
-        "name": "HT로보틱스",
-        "score": 69,
-        "close_price": 7110,
-        "change_rate": 13.22,
-        "next_change_pct": 3.8
-      },
-      {
-        "ticker": "084010",
-        "name": "대한제강",
-        "score": 51,
-        "close_price": 9950,
-        "change_rate": 13.2,
-        "next_change_pct": 5.33
-      },
-      {
-        "ticker": "484120",
-        "name": "도우인시스",
-        "score": 39,
-        "close_price": 23550,
-        "change_rate": 12.68
-      },
-      {
-        "ticker": "139670",
-        "name": "키네마스터",
-        "score": 46,
-        "close_price": 2070,
-        "change_rate": 12.5,
-        "next_change_pct": -10.63
-      },
-      {
-        "ticker": "448280",
-        "name": "에코아이",
-        "score": 49,
-        "close_price": 10000,
-        "change_rate": 12.49
-      },
-      {
-        "ticker": "037950",
-        "name": "엘컴텍",
-        "score": 46,
-        "close_price": 2815,
-        "change_rate": 12.38,
-        "next_change_pct": 0.53
-      },
-      {
-        "ticker": "044480",
-        "name": "빌리언스",
-        "score": 36,
-        "close_price": 3425,
-        "change_rate": 11.93
-      },
-      {
-        "ticker": "088280",
-        "name": "쏘닉스",
-        "score": 48,
-        "close_price": 3535,
-        "change_rate": 11.87
-      },
-      {
-        "ticker": "090470",
-        "name": "제이스로보틱스",
-        "score": 37,
-        "close_price": 4340,
-        "change_rate": 11.28
-      },
-      {
-        "ticker": "288980",
-        "name": "모아데이타",
-        "score": 52,
-        "close_price": 296,
-        "change_rate": 10.86,
-        "next_change_pct": 12.84
-      },
-      {
-        "ticker": "006840",
-        "name": "AK홀딩스",
-        "score": 39,
-        "close_price": 7280,
-        "change_rate": 10.47
-      },
-      {
-        "ticker": "486510",
-        "name": "글로벌테크놀로지",
-        "score": 49,
-        "close_price": 10360,
-        "change_rate": 10.45
-      },
-      {
-        "ticker": "028670",
-        "name": "팬오션",
-        "score": 62,
-        "close_price": 7230,
-        "change_rate": 10.38
-      },
-      {
-        "ticker": "405000",
-        "name": "플라즈맵",
-        "score": 44,
-        "close_price": 4150,
-        "change_rate": 10.37
-      },
-      {
-        "ticker": "432430",
-        "name": "와이랩",
-        "score": 36,
-        "close_price": 1939,
-        "change_rate": 10.36
-      },
-      {
-        "ticker": "059100",
-        "name": "아이컴포넌트",
-        "score": 45,
-        "close_price": 7370,
-        "change_rate": 10.33
-      },
-      {
-        "ticker": "134580",
-        "name": "엔키AX",
-        "score": 43,
-        "close_price": 2110,
-        "change_rate": 10.3
-      },
-      {
-        "ticker": "288180",
-        "name": "케이피항공산업",
-        "score": 61,
-        "close_price": 7870,
-        "change_rate": 10.22
-      },
-      {
-        "ticker": "054930",
-        "name": "유신",
-        "score": 52,
-        "close_price": 23750,
-        "change_rate": 10.21
-      },
-      {
-        "ticker": "256150",
-        "name": "한독크린텍",
-        "score": 45,
-        "close_price": 5400,
-        "change_rate": 10.09
-      },
-      {
-        "ticker": "048830",
-        "name": "엔피케이",
-        "score": 45,
-        "close_price": 1059,
-        "change_rate": 10.08
-      },
-      {
-        "ticker": "317240",
-        "name": "TS트릴리온",
-        "score": 37,
-        "close_price": 1046,
-        "change_rate": 9.99
-      },
-      {
-        "ticker": "056090",
-        "name": "시지메드텍",
-        "score": 46,
-        "close_price": 5740,
-        "change_rate": 9.96
-      },
-      {
-        "ticker": "033340",
-        "name": "좋은사람들",
-        "score": 49,
-        "close_price": 2635,
-        "change_rate": 9.79
-      },
-      {
-        "ticker": "457190",
-        "name": "이수스페셜티케미컬",
-        "score": 63,
-        "close_price": 91000,
-        "change_rate": 9.77
-      },
-      {
-        "ticker": "383930",
-        "name": "디티앤씨알오",
-        "score": 52,
-        "close_price": 2755,
-        "change_rate": 9.76
-      },
-      {
-        "ticker": "376980",
-        "name": "원티드랩",
-        "score": 45,
-        "close_price": 3330,
-        "change_rate": 9.72,
-        "next_change_pct": -6.61
-      },
-      {
-        "ticker": "342870",
-        "name": "오아",
-        "score": 46,
-        "close_price": 3840,
-        "change_rate": 9.71,
-        "next_change_pct": 0.78
-      },
-      {
-        "ticker": "196450",
-        "name": "코아시아씨엠",
-        "score": 45,
-        "close_price": 3590,
-        "change_rate": 9.62,
-        "next_change_pct": -8.36
-      },
-      {
-        "ticker": "334970",
-        "name": "프레스티지바이오로직스",
-        "score": 45,
-        "close_price": 1399,
-        "change_rate": 9.3
-      },
-      {
-        "ticker": "126340",
-        "name": "비나텍",
-        "score": 45,
-        "close_price": 85900,
-        "change_rate": 9.29
-      },
-      {
-        "ticker": "102370",
-        "name": "케이옥션",
-        "score": 45,
-        "close_price": 3065,
-        "change_rate": 9.27
-      },
-      {
-        "ticker": "101360",
-        "name": "에코앤드림",
-        "score": 34,
-        "close_price": 9190,
-        "change_rate": 9.27
-      },
-      {
-        "ticker": "107640",
-        "name": "한중엔시에스",
-        "score": 43,
-        "close_price": 47850,
-        "change_rate": 9.25
-      },
-      {
-        "ticker": "115180",
-        "name": "큐리언트",
-        "score": 45,
-        "close_price": 21400,
-        "change_rate": 9.18
-      },
-      {
-        "ticker": "198940",
-        "name": "한주라이트메탈",
-        "score": 42,
-        "close_price": 1390,
-        "change_rate": 9.11
-      },
-      {
-        "ticker": "229640",
-        "name": "LS에코에너지",
-        "score": 45,
-        "close_price": 69700,
-        "change_rate": 9.08
-      },
-      {
-        "ticker": "001070",
-        "name": "대한방직",
-        "score": 15,
-        "close_price": 5950,
-        "change_rate": 8.97
-      },
-      {
-        "ticker": "464580",
-        "name": "닷밀",
-        "score": 45,
-        "close_price": 1754,
-        "change_rate": 8.88
-      },
-      {
-        "ticker": "317690",
-        "name": "퀀타매트릭스",
-        "score": 43,
-        "close_price": 2365,
-        "change_rate": 8.74
-      },
-      {
-        "ticker": "042600",
-        "name": "새로닉스",
-        "score": 30,
-        "close_price": 11850,
-        "change_rate": 8.72
-      },
-      {
-        "ticker": "118000",
-        "name": "메타케어",
-        "score": 33,
-        "close_price": 1261,
-        "change_rate": 8.71
-      },
-      {
-        "ticker": "051780",
-        "name": "큐로홀딩스",
-        "score": 31,
-        "close_price": 2445,
-        "change_rate": 8.67,
-        "next_change_pct": -2.66
-      },
-      {
-        "ticker": "459100",
-        "name": "위츠",
-        "score": 35,
-        "close_price": 4320,
-        "change_rate": 8.54
-      },
-      {
-        "ticker": "131180",
-        "name": "딜리",
-        "score": 15,
-        "close_price": 4450,
-        "change_rate": 8.54
-      },
-      {
-        "ticker": "033540",
-        "name": "파라텍",
-        "score": 51,
-        "close_price": 2840,
-        "change_rate": 8.4
-      },
-      {
-        "ticker": "246710",
-        "name": "티앤알바이오팹",
-        "score": 39,
-        "close_price": 2220,
-        "change_rate": 8.29
-      },
-      {
-        "ticker": "393890",
-        "name": "더블유씨피",
-        "score": 30,
-        "close_price": 11420,
-        "change_rate": 8.25
-      },
-      {
-        "ticker": "079190",
-        "name": "케스피온",
-        "score": 45,
-        "close_price": 1743,
-        "change_rate": 8.19
-      },
-      {
-        "ticker": "239340",
-        "name": "이스트에이드",
-        "score": 29,
-        "close_price": 2050,
-        "change_rate": 8.07,
-        "next_change_pct": 5.61
-      },
-      {
-        "ticker": "458650",
-        "name": "성우",
-        "score": 30,
-        "close_price": 8240,
-        "change_rate": 7.99
-      },
-      {
-        "ticker": "080470",
-        "name": "성창오토텍",
-        "score": 39,
-        "close_price": 2975,
-        "change_rate": 7.99
-      },
-      {
-        "ticker": "002420",
-        "name": "우양피앤엘",
-        "score": 45,
-        "close_price": 5990,
-        "change_rate": 7.93
-      },
-      {
-        "ticker": "182360",
-        "name": "큐브엔터",
-        "score": 43,
-        "close_price": 6670,
-        "change_rate": 7.93
-      },
-      {
-        "ticker": "323350",
-        "name": "다원넥스뷰",
-        "score": 48,
-        "close_price": 12290,
-        "change_rate": 7.9
-      },
-      {
-        "ticker": "469750",
-        "name": "아이비젼웍스",
-        "score": 30,
-        "close_price": 6150,
-        "change_rate": 7.89
-      },
-      {
-        "ticker": "281740",
-        "name": "레이크머티리얼즈",
-        "score": 35,
-        "close_price": 13160,
-        "change_rate": 7.78
-      },
-      {
-        "ticker": "087010",
-        "name": "펩트론",
-        "score": 51,
-        "close_price": 89300,
-        "change_rate": 7.72
-      },
-      {
-        "ticker": "441270",
-        "name": "파인엠텍",
-        "score": 42,
-        "close_price": 9500,
-        "change_rate": 7.71
-      },
-      {
-        "ticker": "002710",
-        "name": "TCC스틸",
-        "score": 36,
-        "close_price": 14180,
-        "change_rate": 7.67
-      },
-      {
-        "ticker": "020150",
-        "name": "롯데에너지머티리얼즈",
-        "score": 36,
-        "close_price": 55200,
-        "change_rate": 7.6
-      },
-      {
-        "ticker": "357230",
-        "name": "에이치피오",
-        "score": 45,
-        "close_price": 2200,
-        "change_rate": 7.58
-      },
-      {
-        "ticker": "020400",
-        "name": "대동금속",
-        "score": 45,
-        "close_price": 2500,
-        "change_rate": 7.53
-      },
-      {
-        "ticker": "355690",
-        "name": "에이텀",
-        "score": 41,
-        "close_price": 6880,
-        "change_rate": 7.5,
-        "next_change_pct": 1.16
-      },
-      {
-        "ticker": "011690",
-        "name": "와이투솔루션",
-        "score": 42,
-        "close_price": 3680,
-        "change_rate": 7.45
-      },
-      {
-        "ticker": "060900",
-        "name": "에이전트AI",
-        "score": 61,
-        "close_price": 1648,
-        "change_rate": 7.43,
-        "next_change_pct": 3.16
-      },
-      {
-        "ticker": "391710",
-        "name": "코닉오토메이션",
-        "score": 45,
-        "close_price": 1217,
-        "change_rate": 7.41
-      },
-      {
-        "ticker": "131100",
-        "name": "티엔엔터테인먼트",
-        "score": 37,
-        "close_price": 3285,
-        "change_rate": 7.35
-      },
-      {
-        "ticker": "009460",
-        "name": "한창제지",
-        "score": 48,
-        "close_price": 2785,
-        "change_rate": 7.32,
-        "next_change_pct": -4.67
-      },
-      {
-        "ticker": "465770",
-        "name": "STX그린로지스",
-        "score": 49,
-        "close_price": 2440,
-        "change_rate": 7.25
-      },
-      {
-        "ticker": "086820",
-        "name": "바이오솔루션",
-        "score": 51,
-        "close_price": 6210,
-        "change_rate": 7.25
-      },
-      {
-        "ticker": "072990",
-        "name": "에이치시티",
-        "score": 35,
-        "close_price": 3215,
-        "change_rate": 7.17,
-        "next_change_pct": -4.67
-      },
-      {
-        "ticker": "069920",
-        "name": "엑시온그룹",
-        "score": 45,
-        "close_price": 1408,
-        "change_rate": 7.15
-      },
-      {
-        "ticker": "257370",
-        "name": "피엔티엠에스",
-        "score": 30,
-        "close_price": 1910,
-        "change_rate": 7.12,
-        "next_change_pct": -0.31
-      },
-      {
-        "ticker": "025000",
-        "name": "KPX케미칼",
-        "score": 45,
-        "close_price": 64300,
-        "change_rate": 6.99
-      },
-      {
-        "ticker": "261200",
-        "name": "덴티스",
-        "score": 48,
-        "close_price": 2755,
-        "change_rate": 6.99
-      }
-    ],
-    "next_day_filled": true
-  },
-  {
     "date": "20261015",
     "stocks": [
       {
@@ -72854,6 +72122,801 @@
         "name": "세림B&G",
         "score": 58,
         "close_price": 2340,
+        "change_rate": 30.0,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "250930",
+        "name": "예선테크",
+        "score": 61,
+        "close_price": 1543,
+        "change_rate": 29.99,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "475400",
+        "name": "씨메스로보틱스",
+        "score": 60,
+        "close_price": 24150,
+        "change_rate": 29.98,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "060900",
+        "name": "에이전트AI",
+        "score": 61,
+        "close_price": 1487,
+        "change_rate": 29.98,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "093240",
+        "name": "형지엘리트",
+        "score": 61,
+        "close_price": 1791,
+        "change_rate": 29.97,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "456010",
+        "name": "아이씨티케이",
+        "score": 59,
+        "close_price": 23200,
+        "change_rate": 29.97,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "103230",
+        "name": "에스앤더블류",
+        "score": 61,
+        "close_price": 1791,
+        "change_rate": 29.97,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "096870",
+        "name": "엘디티",
+        "score": 55,
+        "close_price": 1700,
+        "change_rate": 29.97,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "001380",
+        "name": "SG글로벌",
+        "score": 61,
+        "close_price": 703,
+        "change_rate": 29.94,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "196700",
+        "name": "웹스",
+        "score": 54,
+        "close_price": 1033,
+        "change_rate": 29.94,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "049070",
+        "name": "인탑스",
+        "score": 56,
+        "close_price": 18790,
+        "change_rate": 29.94,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "034940",
+        "name": "조아제약",
+        "score": 61,
+        "close_price": 1879,
+        "change_rate": 29.94,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "060260",
+        "name": "뉴보텍",
+        "score": 61,
+        "close_price": 673,
+        "change_rate": 29.92,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "131760",
+        "name": "파인텍",
+        "score": 53,
+        "close_price": 1051,
+        "change_rate": 29.91,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "006050",
+        "name": "국영지앤엠",
+        "score": 61,
+        "close_price": 2650,
+        "change_rate": 29.9,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "014990",
+        "name": "인디에프",
+        "score": 59,
+        "close_price": 2760,
+        "change_rate": 29.88,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "003680",
+        "name": "한성기업",
+        "score": 61,
+        "close_price": 4240,
+        "change_rate": 29.86,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "062970",
+        "name": "한국첨단소재",
+        "score": 55,
+        "close_price": 2420,
+        "change_rate": 29.83,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "070300",
+        "name": "퀀텀레일",
+        "score": 77,
+        "close_price": 305,
+        "change_rate": 29.79,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "048830",
+        "name": "엔피케이",
+        "score": 63,
+        "close_price": 812,
+        "change_rate": 29.3,
+        "next_change_pct": -1.11
+      },
+      {
+        "ticker": "177350",
+        "name": "베셀",
+        "score": 45,
+        "close_price": 984,
+        "change_rate": 27.13,
+        "next_change_pct": 1.02
+      },
+      {
+        "ticker": "158430",
+        "name": "아톤",
+        "score": 39,
+        "close_price": 6500,
+        "change_rate": 24.76,
+        "next_change_pct": 1.85
+      },
+      {
+        "ticker": "033340",
+        "name": "좋은사람들",
+        "score": 49,
+        "close_price": 1930,
+        "change_rate": 21.84,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "060720",
+        "name": "KH바텍",
+        "score": 56,
+        "close_price": 16820,
+        "change_rate": 21.53,
+        "next_change_pct": -0.89
+      },
+      {
+        "ticker": "340360",
+        "name": "다보링크",
+        "score": 57,
+        "close_price": 340,
+        "change_rate": 21.43,
+        "next_change_pct": -3.53
+      },
+      {
+        "ticker": "356680",
+        "name": "엑스게이트",
+        "score": 47,
+        "close_price": 17310,
+        "change_rate": 21.3,
+        "next_change_pct": 0.46
+      },
+      {
+        "ticker": "355390",
+        "name": "크라우드웍스",
+        "score": 61,
+        "close_price": 914,
+        "change_rate": 20.26,
+        "next_change_pct": -1.09
+      },
+      {
+        "ticker": "208640",
+        "name": "썸에이지",
+        "score": 73,
+        "close_price": 2290,
+        "change_rate": 20.21,
+        "next_change_pct": 0.22
+      },
+      {
+        "ticker": "025560",
+        "name": "미래산업",
+        "score": 46,
+        "close_price": 5860,
+        "change_rate": 18.98,
+        "next_change_pct": 5.97
+      },
+      {
+        "ticker": "0053F0",
+        "name": "티앤이코리아",
+        "score": 51,
+        "close_price": 15450,
+        "change_rate": 18.57,
+        "next_change_pct": -0.19
+      },
+      {
+        "ticker": "065770",
+        "name": "CS",
+        "score": 46,
+        "close_price": 757,
+        "change_rate": 18.47,
+        "next_change_pct": -2.51
+      },
+      {
+        "ticker": "007110",
+        "name": "일신석재",
+        "score": 39,
+        "close_price": 2115,
+        "change_rate": 18.29,
+        "next_change_pct": -1.89
+      },
+      {
+        "ticker": "437730",
+        "name": "삼현",
+        "score": 58,
+        "close_price": 71500,
+        "change_rate": 18.18,
+        "next_change_pct": -0.28
+      },
+      {
+        "ticker": "092870",
+        "name": "엑시콘",
+        "score": 51,
+        "close_price": 61800,
+        "change_rate": 17.94,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "056360",
+        "name": "코위버",
+        "score": 35,
+        "close_price": 5790,
+        "change_rate": 17.8,
+        "next_change_pct": 2.42
+      },
+      {
+        "ticker": "170920",
+        "name": "엘티씨",
+        "score": 53,
+        "close_price": 37900,
+        "change_rate": 17.7,
+        "next_change_pct": -1.19
+      },
+      {
+        "ticker": "240600",
+        "name": "유진테크놀로지",
+        "score": 53,
+        "close_price": 999,
+        "change_rate": 17.25,
+        "next_change_pct": 0.6
+      },
+      {
+        "ticker": "056730",
+        "name": "CNT85",
+        "score": 47,
+        "close_price": 615,
+        "change_rate": 16.26,
+        "next_change_pct": 1.63
+      },
+      {
+        "ticker": "118000",
+        "name": "메타케어",
+        "score": 56,
+        "close_price": 881,
+        "change_rate": 16.07,
+        "next_change_pct": -0.79
+      },
+      {
+        "ticker": "000500",
+        "name": "가온전선",
+        "score": 53,
+        "close_price": 241000,
+        "change_rate": 15.87,
+        "next_change_pct": -0.62
+      },
+      {
+        "ticker": "263860",
+        "name": "지니언스",
+        "score": 55,
+        "close_price": 47400,
+        "change_rate": 15.75,
+        "next_change_pct": 2.22
+      },
+      {
+        "ticker": "203650",
+        "name": "드림시큐리티",
+        "score": 37,
+        "close_price": 2595,
+        "change_rate": 15.33,
+        "next_change_pct": 0.19
+      },
+      {
+        "ticker": "376900",
+        "name": "로킷헬스케어",
+        "score": 53,
+        "close_price": 23700,
+        "change_rate": 15.05,
+        "next_change_pct": -2.95
+      },
+      {
+        "ticker": "351870",
+        "name": "차이커뮤니케이션",
+        "score": 53,
+        "close_price": 1761,
+        "change_rate": 15.02,
+        "next_change_pct": 1.87
+      },
+      {
+        "ticker": "160190",
+        "name": "하이젠알앤엠",
+        "score": 38,
+        "close_price": 21900,
+        "change_rate": 15.02,
+        "next_change_pct": -1.83
+      },
+      {
+        "ticker": "025750",
+        "name": "한솔홈데코",
+        "score": 49,
+        "close_price": 858,
+        "change_rate": 14.86,
+        "next_change_pct": 0.93
+      },
+      {
+        "ticker": "225590",
+        "name": "패션플랫폼",
+        "score": 51,
+        "close_price": 2875,
+        "change_rate": 14.77,
+        "next_change_pct": -0.35
+      },
+      {
+        "ticker": "047770",
+        "name": "코데즈컴바인",
+        "score": 47,
+        "close_price": 2305,
+        "change_rate": 14.68,
+        "next_change_pct": -1.08
+      },
+      {
+        "ticker": "354200",
+        "name": "엔젠바이오",
+        "score": 51,
+        "close_price": 837,
+        "change_rate": 14.66,
+        "next_change_pct": 0.72
+      },
+      {
+        "ticker": "046970",
+        "name": "우리로",
+        "score": 52,
+        "close_price": 6750,
+        "change_rate": 14.6,
+        "next_change_pct": 2.81
+      },
+      {
+        "ticker": "128540",
+        "name": "에코캡",
+        "score": 57,
+        "close_price": 1128,
+        "change_rate": 14.52,
+        "next_change_pct": -1.77
+      },
+      {
+        "ticker": "440110",
+        "name": "파두",
+        "score": 50,
+        "close_price": 33150,
+        "change_rate": 14.51,
+        "next_change_pct": 1.51
+      },
+      {
+        "ticker": "054410",
+        "name": "케이피티유",
+        "score": 49,
+        "close_price": 2260,
+        "change_rate": 14.49,
+        "next_change_pct": -1.11
+      },
+      {
+        "ticker": "027040",
+        "name": "서울전자통신",
+        "score": 52,
+        "close_price": 1796,
+        "change_rate": 14.47,
+        "next_change_pct": 1.73
+      },
+      {
+        "ticker": "199800",
+        "name": "툴젠",
+        "score": 52,
+        "close_price": 35700,
+        "change_rate": 14.42,
+        "next_change_pct": -0.14
+      },
+      {
+        "ticker": "448900",
+        "name": "한국피아이엠",
+        "score": 34,
+        "close_price": 65000,
+        "change_rate": 13.44,
+        "next_change_pct": -0.31
+      },
+      {
+        "ticker": "465770",
+        "name": "STX그린로지스",
+        "score": 49,
+        "close_price": 1660,
+        "change_rate": 13.39,
+        "next_change_pct": -1.81
+      },
+      {
+        "ticker": "298000",
+        "name": "효성화학",
+        "score": 49,
+        "close_price": 36250,
+        "change_rate": 13.28,
+        "next_change_pct": 0.41
+      },
+      {
+        "ticker": "462350",
+        "name": "이노스페이스",
+        "score": 52,
+        "close_price": 6300,
+        "change_rate": 13.11,
+        "next_change_pct": -1.43
+      },
+      {
+        "ticker": "129920",
+        "name": "대성하이텍",
+        "score": 49,
+        "close_price": 8980,
+        "change_rate": 12.96,
+        "next_change_pct": -0.56
+      },
+      {
+        "ticker": "078600",
+        "name": "대주전자재료",
+        "score": 49,
+        "close_price": 105700,
+        "change_rate": 12.93,
+        "next_change_pct": 1.42
+      },
+      {
+        "ticker": "039440",
+        "name": "에스티아이",
+        "score": 50,
+        "close_price": 21950,
+        "change_rate": 12.68,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "115500",
+        "name": "케이씨에스",
+        "score": 35,
+        "close_price": 9290,
+        "change_rate": 12.2,
+        "next_change_pct": 0.65
+      },
+      {
+        "ticker": "281820",
+        "name": "케이씨텍",
+        "score": 53,
+        "close_price": 93000,
+        "change_rate": 12.18,
+        "next_change_pct": -0.11
+      },
+      {
+        "ticker": "033240",
+        "name": "자화전자",
+        "score": 39,
+        "close_price": 16210,
+        "change_rate": 12.18,
+        "next_change_pct": 1.97
+      },
+      {
+        "ticker": "060230",
+        "name": "제이케이시냅스",
+        "score": 49,
+        "close_price": 759,
+        "change_rate": 12.11,
+        "next_change_pct": -0.92
+      },
+      {
+        "ticker": "059120",
+        "name": "아진엑스텍",
+        "score": 42,
+        "close_price": 7640,
+        "change_rate": 12.02,
+        "next_change_pct": 1.7
+      },
+      {
+        "ticker": "086390",
+        "name": "유니테스트",
+        "score": 43,
+        "close_price": 10620,
+        "change_rate": 11.79,
+        "next_change_pct": 1.41
+      },
+      {
+        "ticker": "353190",
+        "name": "휴럼",
+        "score": 45,
+        "close_price": 1328,
+        "change_rate": 11.69,
+        "next_change_pct": -0.38
+      },
+      {
+        "ticker": "368600",
+        "name": "아이씨에이치",
+        "score": 34,
+        "close_price": 3900,
+        "change_rate": 11.59,
+        "next_change_pct": 0.9
+      },
+      {
+        "ticker": "474650",
+        "name": "링크솔루션",
+        "score": 34,
+        "close_price": 17220,
+        "change_rate": 11.53
+      },
+      {
+        "ticker": "039490",
+        "name": "키움증권",
+        "score": 61,
+        "close_price": 259500,
+        "change_rate": 11.37,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "425420",
+        "name": "티에프이",
+        "score": 45,
+        "close_price": 59100,
+        "change_rate": 11.3
+      },
+      {
+        "ticker": "389500",
+        "name": "에스비비테크",
+        "score": 38,
+        "close_price": 42600,
+        "change_rate": 11.23,
+        "next_change_pct": 0.47
+      },
+      {
+        "ticker": "006805",
+        "name": "미래에셋증권우",
+        "score": 15,
+        "close_price": 9430,
+        "change_rate": 11.2
+      },
+      {
+        "ticker": "0015S0",
+        "name": "페스카로",
+        "score": 36,
+        "close_price": 6650,
+        "change_rate": 11.2,
+        "next_change_pct": 0.15
+      },
+      {
+        "ticker": "079900",
+        "name": "전진건설로봇",
+        "score": 45,
+        "close_price": 41400,
+        "change_rate": 11.14,
+        "next_change_pct": 0.36
+      },
+      {
+        "ticker": "042510",
+        "name": "라온시큐어",
+        "score": 43,
+        "close_price": 20950,
+        "change_rate": 11.02,
+        "next_change_pct": 3.1
+      },
+      {
+        "ticker": "045390",
+        "name": "대아티아이",
+        "score": 45,
+        "close_price": 2480,
+        "change_rate": 10.96
+      },
+      {
+        "ticker": "064290",
+        "name": "인텍플러스",
+        "score": 45,
+        "close_price": 40550,
+        "change_rate": 10.94,
+        "next_change_pct": 1.11
+      },
+      {
+        "ticker": "199730",
+        "name": "바이오인프라",
+        "score": 15,
+        "close_price": 1698,
+        "change_rate": 10.91,
+        "next_change_pct": 1.47
+      },
+      {
+        "ticker": "009580",
+        "name": "무림P&P",
+        "score": 35,
+        "close_price": 1709,
+        "change_rate": 10.83
+      },
+      {
+        "ticker": "066310",
+        "name": "큐에스아이",
+        "score": 35,
+        "close_price": 7580,
+        "change_rate": 10.82,
+        "next_change_pct": 0.26
+      },
+      {
+        "ticker": "318020",
+        "name": "포인트모바일",
+        "score": 15,
+        "close_price": 2490,
+        "change_rate": 10.67,
+        "next_change_pct": 0.2
+      },
+      {
+        "ticker": "058400",
+        "name": "KNN",
+        "score": 45,
+        "close_price": 6230,
+        "change_rate": 10.66
+      },
+      {
+        "ticker": "455900",
+        "name": "엔젤로보틱스",
+        "score": 34,
+        "close_price": 22050,
+        "change_rate": 10.58,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "011070",
+        "name": "LG이노텍",
+        "score": 42,
+        "close_price": 304000,
+        "change_rate": 10.34,
+        "next_change_pct": 1.48
+      },
+      {
+        "ticker": "153890",
+        "name": "져스텍",
+        "score": 34,
+        "close_price": 6800,
+        "change_rate": 10.21,
+        "next_change_pct": 0.74
+      },
+      {
+        "ticker": "019550",
+        "name": "SBI인베스트먼트",
+        "score": 45,
+        "close_price": 530,
+        "change_rate": 10.19,
+        "next_change_pct": 0.38
+      },
+      {
+        "ticker": "389650",
+        "name": "넥스트바이오메디컬",
+        "score": 15,
+        "close_price": 33000,
+        "change_rate": 10.18,
+        "next_change_pct": 0.0
+      },
+      {
+        "ticker": "285800",
+        "name": "진영",
+        "score": 47,
+        "close_price": 2520,
+        "change_rate": 10.04
+      },
+      {
+        "ticker": "011390",
+        "name": "부산산업",
+        "score": 46,
+        "close_price": 38500,
+        "change_rate": 10.0
+      },
+      {
+        "ticker": "488280",
+        "name": "에스투더블유",
+        "score": 33,
+        "close_price": 10340,
+        "change_rate": 10.0,
+        "next_change_pct": 0.77
+      },
+      {
+        "ticker": "071950",
+        "name": "코아스",
+        "score": 39,
+        "close_price": 849,
+        "change_rate": 9.97,
+        "next_change_pct": 3.18
+      },
+      {
+        "ticker": "030720",
+        "name": "동원수산",
+        "score": 45,
+        "close_price": 5440,
+        "change_rate": 9.9
+      },
+      {
+        "ticker": "371950",
+        "name": "풍원정밀",
+        "score": 37,
+        "close_price": 3385,
+        "change_rate": 9.9,
+        "next_change_pct": 0.89
+      },
+      {
+        "ticker": "160980",
+        "name": "싸이맥스",
+        "score": 34,
+        "close_price": 19880,
+        "change_rate": 9.65,
+        "next_change_pct": 0.5
+      },
+      {
+        "ticker": "00680K",
+        "name": "미래에셋증권2우B",
+        "score": 45,
+        "close_price": 8880,
+        "change_rate": 9.63
+      },
+      {
+        "ticker": "412350",
+        "name": "레이저쎌",
+        "score": 32,
+        "close_price": 3945,
+        "change_rate": 9.58,
+        "next_change_pct": 0.63
+      },
+      {
+        "ticker": "451250",
+        "name": "삐아",
+        "score": 47,
+        "close_price": 8730,
+        "change_rate": 9.54
+      }
+    ],
+    "next_day_filled": true
+  },
+  {
+    "date": "20261130",
+    "stocks": [
+      {
+        "ticker": "340440",
+        "name": "세림B&G",
+        "score": 61,
+        "close_price": 2340,
         "change_rate": 30.0
       },
       {
@@ -72866,7 +72929,7 @@
       {
         "ticker": "475400",
         "name": "씨메스로보틱스",
-        "score": 60,
+        "score": 58,
         "close_price": 24150,
         "change_rate": 29.98
       },
@@ -72887,7 +72950,7 @@
       {
         "ticker": "456010",
         "name": "아이씨티케이",
-        "score": 59,
+        "score": 63,
         "close_price": 23200,
         "change_rate": 29.97
       },
@@ -72901,7 +72964,7 @@
       {
         "ticker": "096870",
         "name": "엘디티",
-        "score": 55,
+        "score": 64,
         "close_price": 1700,
         "change_rate": 29.97
       },
@@ -72915,7 +72978,7 @@
       {
         "ticker": "196700",
         "name": "웹스",
-        "score": 54,
+        "score": 58,
         "close_price": 1033,
         "change_rate": 29.94
       },
@@ -72943,7 +73006,7 @@
       {
         "ticker": "131760",
         "name": "파인텍",
-        "score": 53,
+        "score": 57,
         "close_price": 1051,
         "change_rate": 29.91
       },
@@ -72971,7 +73034,7 @@
       {
         "ticker": "062970",
         "name": "한국첨단소재",
-        "score": 55,
+        "score": 59,
         "close_price": 2420,
         "change_rate": 29.83
       },
@@ -72983,25 +73046,39 @@
         "change_rate": 29.79
       },
       {
+        "ticker": "177350",
+        "name": "베셀",
+        "score": 52,
+        "close_price": 994,
+        "change_rate": 28.42
+      },
+      {
         "ticker": "048830",
         "name": "엔피케이",
         "score": 63,
-        "close_price": 812,
-        "change_rate": 29.3
-      },
-      {
-        "ticker": "177350",
-        "name": "베셀",
-        "score": 45,
-        "close_price": 984,
-        "change_rate": 27.13
+        "close_price": 803,
+        "change_rate": 27.87
       },
       {
         "ticker": "158430",
         "name": "아톤",
-        "score": 39,
-        "close_price": 6500,
-        "change_rate": 24.76
+        "score": 43,
+        "close_price": 6620,
+        "change_rate": 27.06
+      },
+      {
+        "ticker": "025560",
+        "name": "미래산업",
+        "score": 50,
+        "close_price": 6210,
+        "change_rate": 26.09
+      },
+      {
+        "ticker": "356680",
+        "name": "엑스게이트",
+        "score": 51,
+        "close_price": 17390,
+        "change_rate": 21.86
       },
       {
         "ticker": "033340",
@@ -73011,74 +73088,60 @@
         "change_rate": 21.84
       },
       {
-        "ticker": "060720",
-        "name": "KH바텍",
-        "score": 56,
-        "close_price": 16820,
-        "change_rate": 21.53
-      },
-      {
-        "ticker": "340360",
-        "name": "다보링크",
-        "score": 57,
-        "close_price": 340,
-        "change_rate": 21.43
-      },
-      {
-        "ticker": "356680",
-        "name": "엑스게이트",
-        "score": 47,
-        "close_price": 17310,
-        "change_rate": 21.3
-      },
-      {
-        "ticker": "355390",
-        "name": "크라우드웍스",
-        "score": 61,
-        "close_price": 914,
-        "change_rate": 20.26
+        "ticker": "056360",
+        "name": "코위버",
+        "score": 39,
+        "close_price": 5930,
+        "change_rate": 20.65
       },
       {
         "ticker": "208640",
         "name": "썸에이지",
         "score": 73,
-        "close_price": 2290,
-        "change_rate": 20.21
+        "close_price": 2295,
+        "change_rate": 20.47
       },
       {
-        "ticker": "025560",
-        "name": "미래산업",
-        "score": 46,
-        "close_price": 5860,
-        "change_rate": 18.98
+        "ticker": "060720",
+        "name": "KH바텍",
+        "score": 56,
+        "close_price": 16670,
+        "change_rate": 20.45
+      },
+      {
+        "ticker": "355390",
+        "name": "크라우드웍스",
+        "score": 54,
+        "close_price": 904,
+        "change_rate": 18.95
       },
       {
         "ticker": "0053F0",
         "name": "티앤이코리아",
-        "score": 51,
-        "close_price": 15450,
-        "change_rate": 18.57
+        "score": 47,
+        "close_price": 15420,
+        "change_rate": 18.34
       },
       {
-        "ticker": "065770",
-        "name": "CS",
-        "score": 46,
-        "close_price": 757,
-        "change_rate": 18.47
+        "ticker": "263860",
+        "name": "지니언스",
+        "score": 55,
+        "close_price": 48450,
+        "change_rate": 18.32
       },
       {
-        "ticker": "007110",
-        "name": "일신석재",
-        "score": 39,
-        "close_price": 2115,
-        "change_rate": 18.29
+        "ticker": "056730",
+        "name": "CNT85",
+        "score": 53,
+        "close_price": 625,
+        "change_rate": 18.15
       },
       {
-        "ticker": "437730",
-        "name": "삼현",
-        "score": 58,
-        "close_price": 71500,
-        "change_rate": 18.18
+        "ticker": "240600",
+        "name": "유진테크놀로지",
+        "score": 53,
+        "close_price": 1005,
+        "change_rate": 17.96
       },
       {
         "ticker": "092870",
@@ -73088,263 +73151,312 @@
         "change_rate": 17.94
       },
       {
-        "ticker": "056360",
-        "name": "코위버",
-        "score": 35,
-        "close_price": 5790,
-        "change_rate": 17.8
-      },
-      {
-        "ticker": "170920",
-        "name": "엘티씨",
-        "score": 53,
-        "close_price": 37900,
-        "change_rate": 17.7
-      },
-      {
-        "ticker": "240600",
-        "name": "유진테크놀로지",
-        "score": 53,
-        "close_price": 999,
-        "change_rate": 17.25
-      },
-      {
-        "ticker": "056730",
-        "name": "CNT85",
-        "score": 47,
-        "close_price": 615,
-        "change_rate": 16.26
-      },
-      {
-        "ticker": "118000",
-        "name": "메타케어",
+        "ticker": "437730",
+        "name": "삼현",
         "score": 56,
-        "close_price": 881,
-        "change_rate": 16.07
+        "close_price": 71300,
+        "change_rate": 17.85
       },
       {
-        "ticker": "000500",
-        "name": "가온전선",
+        "ticker": "046970",
+        "name": "우리로",
+        "score": 59,
+        "close_price": 6940,
+        "change_rate": 17.83
+      },
+      {
+        "ticker": "364950",
+        "name": "에이아이코리아",
         "score": 53,
-        "close_price": 241000,
-        "change_rate": 15.87
-      },
-      {
-        "ticker": "263860",
-        "name": "지니언스",
-        "score": 55,
-        "close_price": 47400,
-        "change_rate": 15.75
-      },
-      {
-        "ticker": "203650",
-        "name": "드림시큐리티",
-        "score": 37,
-        "close_price": 2595,
-        "change_rate": 15.33
-      },
-      {
-        "ticker": "376900",
-        "name": "로킷헬스케어",
-        "score": 53,
-        "close_price": 23700,
-        "change_rate": 15.05
+        "close_price": 3975,
+        "change_rate": 17.78
       },
       {
         "ticker": "351870",
         "name": "차이커뮤니케이션",
         "score": 53,
-        "close_price": 1761,
-        "change_rate": 15.02
+        "close_price": 1794,
+        "change_rate": 17.18
       },
       {
-        "ticker": "160190",
-        "name": "하이젠알앤엠",
-        "score": 38,
-        "close_price": 21900,
-        "change_rate": 15.02
+        "ticker": "340360",
+        "name": "다보링크",
+        "score": 55,
+        "close_price": 328,
+        "change_rate": 17.14
       },
       {
-        "ticker": "025750",
-        "name": "한솔홈데코",
-        "score": 49,
-        "close_price": 858,
-        "change_rate": 14.86
+        "ticker": "487400",
+        "name": "케이앤에스아이앤씨",
+        "score": 67,
+        "close_price": 4250,
+        "change_rate": 16.6
       },
       {
-        "ticker": "225590",
-        "name": "패션플랫폼",
-        "score": 51,
-        "close_price": 2875,
-        "change_rate": 14.77
+        "ticker": "192440",
+        "name": "슈피겐코리아",
+        "score": 56,
+        "close_price": 36600,
+        "change_rate": 16.56
       },
       {
-        "ticker": "047770",
-        "name": "코데즈컴바인",
-        "score": 47,
-        "close_price": 2305,
-        "change_rate": 14.68
+        "ticker": "027040",
+        "name": "서울전자통신",
+        "score": 56,
+        "close_price": 1827,
+        "change_rate": 16.44
       },
       {
-        "ticker": "354200",
-        "name": "엔젠바이오",
-        "score": 51,
-        "close_price": 837,
-        "change_rate": 14.66
-      },
-      {
-        "ticker": "046970",
-        "name": "우리로",
-        "score": 52,
-        "close_price": 6750,
-        "change_rate": 14.6
-      },
-      {
-        "ticker": "128540",
-        "name": "에코캡",
-        "score": 57,
-        "close_price": 1128,
-        "change_rate": 14.52
+        "ticker": "170920",
+        "name": "엘티씨",
+        "score": 69,
+        "close_price": 37450,
+        "change_rate": 16.3
       },
       {
         "ticker": "440110",
         "name": "파두",
         "score": 50,
-        "close_price": 33150,
-        "change_rate": 14.51
+        "close_price": 33650,
+        "change_rate": 16.23
       },
       {
-        "ticker": "054410",
-        "name": "케이피티유",
-        "score": 49,
-        "close_price": 2260,
-        "change_rate": 14.49
+        "ticker": "007110",
+        "name": "일신석재",
+        "score": 39,
+        "close_price": 2075,
+        "change_rate": 16.05
       },
       {
-        "ticker": "027040",
-        "name": "서울전자통신",
-        "score": 52,
-        "close_price": 1796,
-        "change_rate": 14.47
+        "ticker": "025750",
+        "name": "한솔홈데코",
+        "score": 53,
+        "close_price": 866,
+        "change_rate": 15.93
       },
       {
-        "ticker": "199800",
-        "name": "툴젠",
-        "score": 52,
-        "close_price": 35700,
-        "change_rate": 14.42
+        "ticker": "203650",
+        "name": "드림시큐리티",
+        "score": 41,
+        "close_price": 2600,
+        "change_rate": 15.56
       },
       {
-        "ticker": "448900",
-        "name": "한국피아이엠",
-        "score": 34,
-        "close_price": 65000,
-        "change_rate": 13.44
+        "ticker": "065770",
+        "name": "CS",
+        "score": 40,
+        "close_price": 738,
+        "change_rate": 15.49
       },
       {
-        "ticker": "465770",
-        "name": "STX그린로지스",
-        "score": 49,
-        "close_price": 1660,
-        "change_rate": 13.39
+        "ticker": "354200",
+        "name": "엔젠바이오",
+        "score": 55,
+        "close_price": 843,
+        "change_rate": 15.48
       },
       {
-        "ticker": "298000",
-        "name": "효성화학",
-        "score": 49,
-        "close_price": 36250,
-        "change_rate": 13.28
+        "ticker": "118000",
+        "name": "메타케어",
+        "score": 56,
+        "close_price": 874,
+        "change_rate": 15.15
       },
       {
-        "ticker": "462350",
-        "name": "이노스페이스",
-        "score": 52,
-        "close_price": 6300,
-        "change_rate": 13.11
-      },
-      {
-        "ticker": "129920",
-        "name": "대성하이텍",
-        "score": 49,
-        "close_price": 8980,
-        "change_rate": 12.96
+        "ticker": "000500",
+        "name": "가온전선",
+        "score": 53,
+        "close_price": 239500,
+        "change_rate": 15.14
       },
       {
         "ticker": "078600",
         "name": "대주전자재료",
         "score": 49,
-        "close_price": 105700,
-        "change_rate": 12.93
+        "close_price": 107200,
+        "change_rate": 14.53
       },
       {
-        "ticker": "039440",
-        "name": "에스티아이",
-        "score": 50,
-        "close_price": 21950,
-        "change_rate": 12.68
-      },
-      {
-        "ticker": "115500",
-        "name": "케이씨에스",
-        "score": 35,
-        "close_price": 9290,
-        "change_rate": 12.2
-      },
-      {
-        "ticker": "281820",
-        "name": "케이씨텍",
-        "score": 53,
-        "close_price": 93000,
-        "change_rate": 12.18
+        "ticker": "042510",
+        "name": "라온시큐어",
+        "score": 47,
+        "close_price": 21600,
+        "change_rate": 14.47
       },
       {
         "ticker": "033240",
         "name": "자화전자",
         "score": 39,
-        "close_price": 16210,
-        "change_rate": 12.18
+        "close_price": 16530,
+        "change_rate": 14.39
       },
       {
-        "ticker": "060230",
-        "name": "제이케이시냅스",
-        "score": 49,
-        "close_price": 759,
-        "change_rate": 12.11
+        "ticker": "225590",
+        "name": "패션플랫폼",
+        "score": 52,
+        "close_price": 2865,
+        "change_rate": 14.37
+      },
+      {
+        "ticker": "199800",
+        "name": "툴젠",
+        "score": 52,
+        "close_price": 35650,
+        "change_rate": 14.26
       },
       {
         "ticker": "059120",
         "name": "아진엑스텍",
-        "score": 42,
-        "close_price": 7640,
-        "change_rate": 12.02
+        "score": 52,
+        "close_price": 7770,
+        "change_rate": 13.93
+      },
+      {
+        "ticker": "298000",
+        "name": "효성화학",
+        "score": 49,
+        "close_price": 36400,
+        "change_rate": 13.75
+      },
+      {
+        "ticker": "071950",
+        "name": "코아스",
+        "score": 51,
+        "close_price": 876,
+        "change_rate": 13.47
+      },
+      {
+        "ticker": "047770",
+        "name": "코데즈컴바인",
+        "score": 47,
+        "close_price": 2280,
+        "change_rate": 13.43
       },
       {
         "ticker": "086390",
         "name": "유니테스트",
-        "score": 43,
-        "close_price": 10620,
-        "change_rate": 11.79
+        "score": 39,
+        "close_price": 10770,
+        "change_rate": 13.37
       },
       {
-        "ticker": "353190",
-        "name": "휴럼",
-        "score": 45,
-        "close_price": 1328,
-        "change_rate": 11.69
+        "ticker": "054410",
+        "name": "케이피티유",
+        "score": 49,
+        "close_price": 2235,
+        "change_rate": 13.22
+      },
+      {
+        "ticker": "448900",
+        "name": "한국피아이엠",
+        "score": 38,
+        "close_price": 64800,
+        "change_rate": 13.09
+      },
+      {
+        "ticker": "160190",
+        "name": "하이젠알앤엠",
+        "score": 34,
+        "close_price": 21500,
+        "change_rate": 12.92
+      },
+      {
+        "ticker": "115500",
+        "name": "케이씨에스",
+        "score": 39,
+        "close_price": 9350,
+        "change_rate": 12.92
+      },
+      {
+        "ticker": "039440",
+        "name": "에스티아이",
+        "score": 35,
+        "close_price": 21950,
+        "change_rate": 12.68
       },
       {
         "ticker": "368600",
         "name": "아이씨에이치",
         "score": 34,
-        "close_price": 3900,
-        "change_rate": 11.59
+        "close_price": 3935,
+        "change_rate": 12.59
       },
       {
-        "ticker": "474650",
-        "name": "링크솔루션",
-        "score": 34,
-        "close_price": 17220,
-        "change_rate": 11.53
+        "ticker": "199730",
+        "name": "바이오인프라",
+        "score": 17,
+        "close_price": 1723,
+        "change_rate": 12.54
+      },
+      {
+        "ticker": "128540",
+        "name": "에코캡",
+        "score": 57,
+        "close_price": 1108,
+        "change_rate": 12.49
+      },
+      {
+        "ticker": "129920",
+        "name": "대성하이텍",
+        "score": 49,
+        "close_price": 8930,
+        "change_rate": 12.33
+      },
+      {
+        "ticker": "064290",
+        "name": "인텍플러스",
+        "score": 43,
+        "close_price": 41000,
+        "change_rate": 12.18
+      },
+      {
+        "ticker": "281820",
+        "name": "케이씨텍",
+        "score": 53,
+        "close_price": 92900,
+        "change_rate": 12.06
+      },
+      {
+        "ticker": "011070",
+        "name": "LG이노텍",
+        "score": 46,
+        "close_price": 308500,
+        "change_rate": 11.98
+      },
+      {
+        "ticker": "389500",
+        "name": "에스비비테크",
+        "score": 40,
+        "close_price": 42800,
+        "change_rate": 11.75
+      },
+      {
+        "ticker": "376900",
+        "name": "로킷헬스케어",
+        "score": 45,
+        "close_price": 23000,
+        "change_rate": 11.65
+      },
+      {
+        "ticker": "469750",
+        "name": "아이비젼웍스",
+        "score": 45,
+        "close_price": 3325,
+        "change_rate": 11.58
+      },
+      {
+        "ticker": "079900",
+        "name": "전진건설로봇",
+        "score": 45,
+        "close_price": 41550,
+        "change_rate": 11.54
+      },
+      {
+        "ticker": "462350",
+        "name": "이노스페이스",
+        "score": 48,
+        "close_price": 6210,
+        "change_rate": 11.49
       },
       {
         "ticker": "039490",
@@ -73354,95 +73466,109 @@
         "change_rate": 11.37
       },
       {
-        "ticker": "425420",
-        "name": "티에프이",
-        "score": 45,
-        "close_price": 59100,
-        "change_rate": 11.3
-      },
-      {
-        "ticker": "389500",
-        "name": "에스비비테크",
-        "score": 38,
-        "close_price": 42600,
-        "change_rate": 11.23
-      },
-      {
-        "ticker": "006805",
-        "name": "미래에셋증권우",
-        "score": 15,
-        "close_price": 9430,
-        "change_rate": 11.2
-      },
-      {
         "ticker": "0015S0",
         "name": "페스카로",
         "score": 36,
-        "close_price": 6650,
-        "change_rate": 11.2
+        "close_price": 6660,
+        "change_rate": 11.37
       },
       {
-        "ticker": "079900",
-        "name": "전진건설로봇",
+        "ticker": "465770",
+        "name": "STX그린로지스",
         "score": 45,
-        "close_price": 41400,
-        "change_rate": 11.14
+        "close_price": 1630,
+        "change_rate": 11.34
       },
       {
-        "ticker": "042510",
-        "name": "라온시큐어",
-        "score": 43,
-        "close_price": 20950,
-        "change_rate": 11.02
-      },
-      {
-        "ticker": "045390",
-        "name": "대아티아이",
+        "ticker": "353190",
+        "name": "휴럼",
         "score": 45,
-        "close_price": 2480,
-        "change_rate": 10.96
-      },
-      {
-        "ticker": "064290",
-        "name": "인텍플러스",
-        "score": 45,
-        "close_price": 40550,
-        "change_rate": 10.94
-      },
-      {
-        "ticker": "199730",
-        "name": "바이오인프라",
-        "score": 15,
-        "close_price": 1698,
-        "change_rate": 10.91
-      },
-      {
-        "ticker": "009580",
-        "name": "무림P&P",
-        "score": 35,
-        "close_price": 1709,
-        "change_rate": 10.83
+        "close_price": 1323,
+        "change_rate": 11.27
       },
       {
         "ticker": "066310",
         "name": "큐에스아이",
-        "score": 35,
-        "close_price": 7580,
-        "change_rate": 10.82
+        "score": 39,
+        "close_price": 7600,
+        "change_rate": 11.11
+      },
+      {
+        "ticker": "060230",
+        "name": "제이케이시냅스",
+        "score": 45,
+        "close_price": 752,
+        "change_rate": 11.08
+      },
+      {
+        "ticker": "153890",
+        "name": "져스텍",
+        "score": 34,
+        "close_price": 6850,
+        "change_rate": 11.02
+      },
+      {
+        "ticker": "009155",
+        "name": "삼성전기우",
+        "score": 15,
+        "close_price": 319500,
+        "change_rate": 10.94
       },
       {
         "ticker": "318020",
         "name": "포인트모바일",
         "score": 15,
-        "close_price": 2490,
-        "change_rate": 10.67
+        "close_price": 2495,
+        "change_rate": 10.89
       },
       {
-        "ticker": "058400",
-        "name": "KNN",
+        "ticker": "371950",
+        "name": "풍원정밀",
+        "score": 41,
+        "close_price": 3415,
+        "change_rate": 10.88
+      },
+      {
+        "ticker": "481070",
+        "name": "에이유브랜즈",
+        "score": 39,
+        "close_price": 12540,
+        "change_rate": 10.88
+      },
+      {
+        "ticker": "488280",
+        "name": "에스투더블유",
+        "score": 33,
+        "close_price": 10420,
+        "change_rate": 10.85
+      },
+      {
+        "ticker": "318060",
+        "name": "그래피",
         "score": 45,
-        "close_price": 6230,
+        "close_price": 10900,
         "change_rate": 10.66
+      },
+      {
+        "ticker": "001000",
+        "name": "신라섬유",
+        "score": 61,
+        "close_price": 2110,
+        "change_rate": 10.64
+      },
+      {
+        "ticker": "033050",
+        "name": "제이엠아이",
+        "score": 35,
+        "close_price": 2970,
+        "change_rate": 10.61
+      },
+      {
+        "ticker": "019550",
+        "name": "SBI인베스트먼트",
+        "score": 45,
+        "close_price": 532,
+        "change_rate": 10.6
       },
       {
         "ticker": "455900",
@@ -73452,25 +73578,32 @@
         "change_rate": 10.58
       },
       {
-        "ticker": "011070",
-        "name": "LG이노텍",
-        "score": 42,
-        "close_price": 304000,
-        "change_rate": 10.34
+        "ticker": "031980",
+        "name": "피에스케이홀딩스",
+        "score": 43,
+        "close_price": 147700,
+        "change_rate": 10.31
       },
       {
-        "ticker": "153890",
-        "name": "져스텍",
-        "score": 34,
-        "close_price": 6800,
-        "change_rate": 10.21
+        "ticker": "412350",
+        "name": "레이저쎌",
+        "score": 28,
+        "close_price": 3970,
+        "change_rate": 10.28
       },
       {
-        "ticker": "019550",
-        "name": "SBI인베스트먼트",
+        "ticker": "402340",
+        "name": "SK스퀘어",
         "score": 45,
-        "close_price": 530,
-        "change_rate": 10.19
+        "close_price": 757500,
+        "change_rate": 10.26
+      },
+      {
+        "ticker": "160980",
+        "name": "싸이맥스",
+        "score": 34,
+        "close_price": 19980,
+        "change_rate": 10.2
       },
       {
         "ticker": "389650",
@@ -73478,76 +73611,6 @@
         "score": 15,
         "close_price": 33000,
         "change_rate": 10.18
-      },
-      {
-        "ticker": "285800",
-        "name": "진영",
-        "score": 47,
-        "close_price": 2520,
-        "change_rate": 10.04
-      },
-      {
-        "ticker": "011390",
-        "name": "부산산업",
-        "score": 46,
-        "close_price": 38500,
-        "change_rate": 10.0
-      },
-      {
-        "ticker": "488280",
-        "name": "에스투더블유",
-        "score": 33,
-        "close_price": 10340,
-        "change_rate": 10.0
-      },
-      {
-        "ticker": "071950",
-        "name": "코아스",
-        "score": 39,
-        "close_price": 849,
-        "change_rate": 9.97
-      },
-      {
-        "ticker": "030720",
-        "name": "동원수산",
-        "score": 45,
-        "close_price": 5440,
-        "change_rate": 9.9
-      },
-      {
-        "ticker": "371950",
-        "name": "풍원정밀",
-        "score": 37,
-        "close_price": 3385,
-        "change_rate": 9.9
-      },
-      {
-        "ticker": "160980",
-        "name": "싸이맥스",
-        "score": 34,
-        "close_price": 19880,
-        "change_rate": 9.65
-      },
-      {
-        "ticker": "00680K",
-        "name": "미래에셋증권2우B",
-        "score": 45,
-        "close_price": 8880,
-        "change_rate": 9.63
-      },
-      {
-        "ticker": "412350",
-        "name": "레이저쎌",
-        "score": 32,
-        "close_price": 3945,
-        "change_rate": 9.58
-      },
-      {
-        "ticker": "451250",
-        "name": "삐아",
-        "score": 47,
-        "close_price": 8730,
-        "change_rate": 9.54
       }
     ],
     "next_day_filled": true
